@@ -2,7 +2,7 @@
   <img src="images/mascote.png" alt="mascote do dbSlice" width="120">
 </p>
 
-<h1 align="center">dbSlice — Exemplos de Jobs</h1>
+<h1 align="center">dbSlice — Exemplos de Jobs - 2.3</h1>
 
 <p align="center">
   Arquivos de job prontos para adaptar, para o <a href="https://dbslice.net"><b>dbSlice</b></a> —
