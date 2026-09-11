@@ -2,7 +2,7 @@
   <img src="images/mascote.png" alt="dbSlice mascot" width="120">
 </p>
 
-<h1 align="center">dbSlice — Job Samples</h1>
+<h1 align="center">dbSlice — Job Samples - 2.3</h1>
 
 <p align="center">
   Ready-to-adapt CLI job files for <a href="https://dbslice.net"><b>dbSlice</b></a> —
