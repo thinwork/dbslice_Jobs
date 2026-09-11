@@ -1,0 +1,23 @@
+{
+  "nome": "Refresh the QA environment from production, masking non-key columns",
+  "tipo": "Clone",
+  "origem": {
+    "environment": "PRD",
+    "db": "userapp",
+    "type": "TABLE",
+    "object": "customers",
+    "key": "id"
+  },
+  "destino": {
+    "environment": "QAS",
+    "db": "userapp",
+    "type": "TABLE",
+    "object": "customers",
+    "key": "id"
+  },
+  "pageSize": 20000,
+  "createTargetIfMissing": true,
+  "ofuscar": true,
+  "alertemail": true,
+  "email": ["qa-team@example.com"]
+}

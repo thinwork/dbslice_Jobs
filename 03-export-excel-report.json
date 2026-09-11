@@ -1,0 +1,18 @@
+{
+  "nome": "Weekly Excel report",
+  "tipo": "Export",
+  "origem": {
+    "environment": "DEV",
+    "db": "userapp",
+    "type": "TABLE",
+    "object": "invoices",
+    "key": "id",
+    "where": "issued_at >= DATEADD(day, -7, GETDATE())"
+  },
+  "diretory": "./out/",
+  "file": "invoices-last-7-days.xlsx",
+  "format": "EXCEL",
+  "ofuscar": false,
+  "alertemail": true,
+  "email": ["finance@example.com", "ops@example.com"]
+}

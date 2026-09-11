@@ -1,0 +1,24 @@
+{
+  "nome": "Nightly full refresh of a reporting replica (TRUNCATE + reload)",
+  "tipo": "Sync",
+  "mode": "ForceLoad",
+  "origem": {
+    "environment": "PRD",
+    "db": "userapp",
+    "type": "TABLE",
+    "object": "orders",
+    "key": "id"
+  },
+  "destino": {
+    "environment": "REPORTING",
+    "db": "reporting",
+    "type": "TABLE",
+    "object": "orders_replica",
+    "key": "id"
+  },
+  "pageSize": 50000,
+  "createTargetIfMissing": true,
+  "ofuscar": false,
+  "alertemail": true,
+  "email": ["ops@example.com"]
+}

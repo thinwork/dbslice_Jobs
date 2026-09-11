@@ -1,0 +1,22 @@
+{
+  "nome": "Read-only reconciliation: source vs. target",
+  "tipo": "Status",
+  "origem": {
+    "environment": "DEV",
+    "db": "userapp",
+    "type": "TABLE",
+    "object": "customers",
+    "key": "id"
+  },
+  "destino": {
+    "environment": "PRD",
+    "db": "userapp",
+    "type": "TABLE",
+    "object": "customers",
+    "key": "id"
+  },
+  "pageSize": 20000,
+  "ofuscar": false,
+  "alertemail": true,
+  "email": ["ops@example.com"]
+}

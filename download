@@ -1,0 +1,9 @@
+# Output of running the sample jobs locally
+out/
+*.log
+*.tmp
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.swp

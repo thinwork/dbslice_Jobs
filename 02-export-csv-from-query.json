@@ -1,0 +1,17 @@
+{
+  "nome": "Export CSV from a SELECT, then e-mail the report",
+  "tipo": "Export",
+  "origem": {
+    "environment": "DEV",
+    "db": "userapp",
+    "type": "QUERY",
+    "query": "SELECT TOP 1000 id, name, created_at FROM orders WHERE status = 'OPEN' ORDER BY id",
+    "key": "id"
+  },
+  "diretory": "./out/",
+  "file": "open-orders.csv",
+  "format": "CSV",
+  "ofuscar": false,
+  "alertemail": true,
+  "email": ["ops@example.com"]
+}

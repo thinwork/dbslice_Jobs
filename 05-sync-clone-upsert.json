@@ -1,0 +1,23 @@
+{
+  "nome": "Clone: insert new rows and update changed ones",
+  "tipo": "Clone",
+  "origem": {
+    "environment": "DEV",
+    "db": "userapp",
+    "type": "TABLE",
+    "object": "products",
+    "key": "id"
+  },
+  "destino": {
+    "environment": "PRD",
+    "db": "userapp",
+    "type": "TABLE",
+    "object": "products",
+    "key": "id"
+  },
+  "pageSize": 20000,
+  "createTargetIfMissing": true,
+  "ofuscar": false,
+  "alertemail": false,
+  "email": []
+}

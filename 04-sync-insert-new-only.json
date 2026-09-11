@@ -1,0 +1,23 @@
+{
+  "nome": "Insert only the rows missing on the target",
+  "tipo": "Insert",
+  "origem": {
+    "environment": "DEV",
+    "db": "userapp",
+    "type": "TABLE",
+    "object": "customers",
+    "key": "id"
+  },
+  "destino": {
+    "environment": "PRD",
+    "db": "userapp",
+    "type": "TABLE",
+    "object": "customers",
+    "key": "id"
+  },
+  "pageSize": 20000,
+  "createTargetIfMissing": true,
+  "ofuscar": false,
+  "alertemail": false,
+  "email": []
+}

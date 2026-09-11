@@ -1,0 +1,23 @@
+{
+  "nome": "BIG TRANSFER SQLITE",
+  "tipo": "Clone",
+  "origem": {
+    "environment": "ON-PREM",
+    "db": "bigdata_sqlite",
+    "type": "TABLE",
+    "object": "movement",
+    "key": "ID_CONTRATO"
+  },
+  "destino": {
+    "environment": "CLOUD",
+    "db": "azure_sql_userapp",
+    "type": "TABLE",
+    "object": "movement",
+    "key": "ID_CONTRATO"
+  },
+  "pageSize": 100000,
+  "createTargetIfMissing": false,
+  "ofuscar": false,
+  "alertemail": false,
+  "email": []
+}

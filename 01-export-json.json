@@ -1,0 +1,18 @@
+{
+  "nome": "Export table to JSON",
+  "tipo": "Export",
+  "origem": {
+    "environment": "DEV",
+    "db": "userapp",
+    "type": "TABLE",
+    "object": "customers",
+    "key": "id"
+  },
+  "diretory": "./out/",
+  "file": "customers.json",
+  "format": "JSON",
+  "pageSize": 20000,
+  "ofuscar": false,
+  "alertemail": false,
+  "email": []
+}
