@@ -13,5 +13,5 @@ Before opening a PR, please make sure your sample:
 - Is valid JSON and follows the [job file format](README.md#job-file-format-summary).
 
 Questions or something doesn't work as documented? Reach out to
-**support@dbslice.net** (or **suporte@dbslice.com.br** in Brazil) rather than
+**suporte@thinwork.com.br** rather than
 filing an issue with account-specific details.

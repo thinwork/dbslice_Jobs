@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://dbslice.net">Site</a> ·
-  <a href="mailto:suporte@dbslice.com.br">Suporte</a> ·
+  <a href="mailto:suporte@thinwork.com.br">Suporte</a> ·
   <a href="README.md">Read in English</a>
 </p>
 
@@ -141,7 +141,7 @@ padrão — sem serviço, sem tarefa agendada, sem privilégio elevado, sem
 telemetria. Interface em inglês, Português (Brasil), Español e Deutsch.
 
 - Site: <https://dbslice.net> / <https://dbslice.com.br>
-- Suporte: <suporte@dbslice.com.br> · Internacional: <support@dbslice.net>
+- Suporte: <suporte@thinwork.com.br>
 - X: [@dbsliceapp](https://x.com/dbsliceapp) · [LinkedIn](https://www.linkedin.com/company/thinwork-tecnologia) · [YouTube](https://www.youtube.com/@dbslice)
 
 ## Licença

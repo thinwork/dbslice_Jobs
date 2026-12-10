@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://dbslice.net">Website</a> ·
-  <a href="mailto:support@dbslice.net">Support</a> ·
+  <a href="mailto:suporte@thinwork.com.br">Support</a> ·
   <a href="README.pt-BR.md">Leia em português</a>
 </p>
 
@@ -140,7 +140,7 @@ no service, no scheduled task, no elevated privileges, no telemetry. Interface i
 English, Português (Brasil), Español and Deutsch.
 
 - Website: <https://dbslice.net> / <https://dbslice.com.br>
-- Support: <support@dbslice.net> · Brasil: <suporte@dbslice.com.br>
+- Support: <suporte@thinwork.com.br>
 - X: [@dbsliceapp](https://x.com/dbsliceapp) · [LinkedIn](https://www.linkedin.com/company/thinwork-tecnologia) · [YouTube](https://www.youtube.com/@dbslice)
 
 ## License
